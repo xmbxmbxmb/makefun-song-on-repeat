@@ -12,3 +12,7 @@ output.write_text(ENTRY + "\n", encoding="utf-8")
 output.chmod(0o644)
 # End of entry.
 # End of entry.
+# Revision alpha for makefun-song-on-repeat.
+# Revision alpha for makefun-song-on-repeat.
+# Revision beta for makefun-song-on-repeat.
+# Revision beta for makefun-song-on-repeat.
